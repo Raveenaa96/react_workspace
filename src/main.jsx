@@ -1,9 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ImagesComponent } from './react-learnings/ImagesComponent.jsx'
+import { EmployeeList } from './react-learnings/EmployeeList.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ImagesComponent />
+    <EmployeeList />
   </StrictMode>,
 )
